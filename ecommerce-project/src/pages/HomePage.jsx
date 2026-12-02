@@ -24,7 +24,7 @@ export function HomePage() {
         </div>
 
         <div className="right-section">
-            <a className="orders-link header-link" href="orders.html">
+            <a className="orders-link header-link" href="/oreders">
 
             <span className="orders-text">Orders</span>
             </a>
