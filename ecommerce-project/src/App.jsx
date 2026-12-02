@@ -1,8 +1,8 @@
-import { Routes, Route } from 'react-router'
-import { HomePage } from './pages/HomePage'
-import { Checkout } from './pages/Checkout'
-import { orders } from './pages/oreders'
-import heroImg from './assets/hero.png'
+import { Routes, Route } from 'react-router';
+import { HomePage } from './pages/HomePage';
+import { Checkout } from './pages/Checkout';
+import { oreders } from './pages/oreders';
+
 
 import './App.css'
 
