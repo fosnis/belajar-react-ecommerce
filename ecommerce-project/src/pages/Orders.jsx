@@ -1,7 +1,7 @@
 import './orders.css'
 
 
-export function orders  () {
+export function Orders  () {
     return(
         <>  
             <div className="header">
